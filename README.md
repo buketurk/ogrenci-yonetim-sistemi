@@ -1,2 +1,2 @@
-Öğrenci Yönetim Sistemi
-Python temel konularını göstermek için hazırlanmıştır
+# Öğrenci Yönetim Sistemi
+# Python temel konularını göstermek için hazırlanmıştır
